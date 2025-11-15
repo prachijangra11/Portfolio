@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prachi | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- NAVIGATION -->
+    <header>
+        <nav>
+            <h2 class="logo">Prachi</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#education">Education & Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                 <li><a href="#societies">Societies</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+               
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home">
+        <div class="home-text">
+            <h1>Hi, I'm <span>Prachi</span></h1>
+            <p>Aspiring Engineer | Tech Enthusiast | Creative Developer</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <img src="Image3.png" class="about-img">
+            <p>
+                I'm Prachi, a passionate learner driven by technology and innovation.
+                I love building projects, exploring new coding concepts, and working on ideas that blend logic with creativity.
+                My goal is to become a skilled software engineer while constantly improving myself.
+            </p>
+        </div>
+    </section>
+
+    <!-- EDUCATION & SKILLS -->
+    <section id="education" class="education">
+        <h2 class="section-title">Education & Skills</h2>
+        <div class="edu-skill-container">
+
+            <div class="box">
+                <h3>Education</h3>
+                <p><strong>B.Tech (Ongoing)</strong></p>
+                <p>Currently developing strong foundations in computer science and engineering concepts.</p>
+            </div>
+
+            <div class="box">
+                <h3>Skills</h3>
+                <ul>
+                    <li>C Programming</li>
+                    <li>HTML & CSS</li>
+                    <li>Problem Solving</li>
+                    <li>Basic Python</li>
+                    <li>Creative Writing</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">Projects / Portfolio</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <h3>1. Garbage Collector Machine</h3>
+                <p>An innovative science exhibit for automated garbage collection. Won 2nd prize at state level.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>2. Personal Portfolio Website</h3>
+                <p>A fully responsive, portfolio website designed using HTML and CSS.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>3. C Language Mini Projects</h3>
+                <p>Basic programs including calculator, file manager, and student record system.</p>
+            </div>
+
+        </div>
+    </section>
+    <!-- SOCIETIES & CLUBS -->
+<section id="societies" class="projects">
+    <h2 class="section-title">Societies & Clubs</h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <h3>AIMS-DTU</h3>
+            <p>Active member contributing to science awareness, innovation-based activities, and technical events.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Girl-Up</h3>
+            <p>Part of a global leadership initiative empowering young women through campaigns and community programs.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Kalakriti</h3>
+            <p>Member of the creative arts society involved in design, creativity, and event decoration activities.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>E-Cell (Entrepreneurship Cell)</h3>
+            <p>Engaged in developing entrepreneurial skills, startup culture awareness, and innovation competitions.</p>
+        </div>
+
+        
+
+    </div>
+</section>
+
+
+    <!-- CONTACT -->
+<footer>
+    <section id="contact" class="contact">
+            <h2 class="section-title">Contact Me</h2>
+
+            <div class="contact-info">
+        <p><strong>Email:</strong> 
+            <a href="mailto:prachijangra@gmail.com">prachijangra@gmail.com</a>
+        </p>
+
+        <p><strong>LinkedIn:</strong> 
+            <a href="https://www.linkedin.com/in/prachi-jangra-b7326a270/" target="_blank">
+                https://www.linkedin.com/in/prachi-jangra-b7326a270/
+            </a>
+        </p>
+
+        <p><strong>GitHub:</strong> 
+            <a href="https://github.com/prachijangra11" target="_blank">
+                https://github.com/prachijangra11
+            </a>
+        </p>
+          </div>
+
+
+            <!-- MESSAGE BOX -->
+            <form class="message-box" onsubmit="sendMail(event)">
+            <h3>Send me a message</h3>
+
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">Send</button>
+             </form>
+
+    </section>
+</footer>     
+
+</body>
+</html>
